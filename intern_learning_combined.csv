@@ -1,0 +1,11 @@
+intern_id,course_id,rating,completed,title,category,difficulty,duration
+1,101,5,1,Python Basics,Programming,Beginner,4h
+1,102,4,1,Data Structures,Programming,Intermediate,6h
+1,103,3,0,Communication Skills,Soft Skills,Beginner,3h
+2,101,4,1,Python Basics,Programming,Beginner,4h
+2,104,5,1,Machine Learning,AI,Advanced,8h
+3,102,2,0,Data Structures,Programming,Intermediate,6h
+3,103,4,1,Communication Skills,Soft Skills,Beginner,3h
+3,105,5,1,Team Collaboration,Soft Skills,Intermediate,5h
+4,101,3,1,Python Basics,Programming,Beginner,4h
+4,105,4,1,Team Collaboration,Soft Skills,Intermediate,5h
